@@ -1,10 +1,13 @@
 # 北欧 极光 圣诞夜的海湾
 
-一个用 TypeScript 和 Three.js 构建的极光海湾。场景、天气与环境声实时生成，背景音乐使用麗美的《SMALL HAPPINESS》。浏览器需支持 WebGL 2。
+> [!NOTE]
+> 浏览器需支持 WebGL 2
 
-## 开发与构建
+用 TypeScript 和 Three.js 构建的极光海湾，场景、天气与环境声实时运算生成，背景音乐使用麗美的《SMALL HAPPINESS》
 
-使用 Node.js 24，在项目根目录执行。
+## 开发
+
+使用 Node.js 24，在项目根目录执行
 
 ```sh
 npm ci
@@ -12,6 +15,8 @@ npm run dev
 ```
 
 打开 [本地预览](http://127.0.0.1:5173/)。修改源码后浏览器自动刷新。按 Ctrl+C 停止。
+
+## 构建
 
 ```sh
 npm test
@@ -45,5 +50,5 @@ npm run build
 
 本项目由 `gpt6.3 astra` 完成，本人只提供了素材美术建议
 
-> [IMPORTANT]
+> [!IMPORTANT]
 > 本项目是 2026 年圣诞节送给 @Ginkgo77777 的礼物，祝愿大家圣诞快乐
