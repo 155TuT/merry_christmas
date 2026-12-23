@@ -20,16 +20,6 @@ npm run build
 
 `build` 先做严格类型检查，再由 [esbuild](tools/build.ts) 写入 `dist/`。可直接打开 `dist/index.html`，复制时保留同级的 `assets/`。路径均为相对路径，可从域名根目录或仓库子路径访问。
 
-### GitHub Pages
-
-以 `merry_christmas/` 为仓库根目录，提交源码和 `package-lock.json`。[部署工作流](.github/workflows/pages.yml)已配置好。
-
-1. 在仓库 **Settings → Pages → Build and deployment** 中将 **Source** 设为 [GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
-2. 推送到 `main`，或在 **Actions → Deploy Pages** 手动运行。如果使用其他发布分支，修改工作流中的 `branches`。
-3. 工作流执行 `npm ci`、测试和构建，仅上传 `dist/`。部署后的链接显示在工作流的 `github-pages` 环境中。
-
-成品包含完整的 [FLAC](assets/albums/麗美%20-%20SMALL%20HAPPINESS.flac)。公开发布前请确认音源的使用授权。
-
 ## 操作
 
 按 **Esc** 或轻点画面打开菜单。画面、巡游和两路声音停在当前位置。再按 Esc、点击菜单外或选择「继续」返回。原有 `H` 快捷键仍可用。
