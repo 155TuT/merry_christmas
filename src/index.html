@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#071728" />
+    <title>圣诞夜的海湾 · Jul ved fjorden</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./assets/menu.css" />
+    <script defer src="./assets/scene.js"></script>
+  </head>
+  <body>
+    <canvas
+      id="fjord"
+      tabindex="0"
+      role="img"
+      aria-label="极光下的圣诞海湾。拖动环视，滚轮或双指缩放，双击复位，空格暂停，轻点或按 Esc 打开菜单。"
+    ></canvas>
+    <div id="status" role="status">正在生成圣诞夜的海湾…</div>
+    <dialog id="menu" aria-labelledby="title">
+      <header>
+        <h1 id="title" tabindex="-1" autofocus>圣诞夜的海湾</h1>
+        <div class="toolbar">
+          <button id="photo" aria-label="保存画面" aria-keyshortcuts="P"></button>
+          <button id="fullscreen" aria-label="全屏" aria-keyshortcuts="F"></button>
+          <button id="close" aria-label="关闭菜单" aria-keyshortcuts="Escape"></button>
+        </div>
+      </header>
+      <div role="tablist" aria-label="设置"></div>
+      <div class="panels">
+        <section id="general" role="tabpanel" aria-labelledby="tab-general">
+          <div id="audio"></div>
+          <div id="quality" role="radiogroup" aria-label="画质"></div>
+        </section>
+        <section id="layers" role="tabpanel" aria-labelledby="tab-layers" hidden></section>
+        <section id="views" role="tabpanel" aria-labelledby="tab-views" hidden></section>
+      </div>
+      <footer>
+        <button id="tour" aria-keyshortcuts="O"></button>
+        <button id="return"></button>
+      </footer>
+    </dialog>
+    <audio id="music" loop preload="none" hidden src="./assets/small-happiness.flac"></audio>
+    <noscript>请启用 JavaScript 和 WebGL 2 观看海湾。</noscript>
+  </body>
+</html>

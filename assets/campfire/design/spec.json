@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "seed": 20261225,
+  "unit": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "floor center",
+  "profiles": {
+    "high": {
+      "solids": {
+        "min": [
+          -0.512339,
+          0,
+          -0.499378
+        ],
+        "max": [
+          0.510998,
+          0.298571,
+          0.504361
+        ],
+        "size": [
+          1.023337,
+          0.298571,
+          1.003738
+        ],
+        "meshes": 13,
+        "triangles": 205262
+      },
+      "wood": {
+        "count": 6,
+        "triangles": 112054
+      },
+      "hearth": {
+        "stones": 21,
+        "fragments": 1986,
+        "incandescent": 894,
+        "triangles": 93208
+      },
+      "textures": 11,
+      "flame": {
+        "steps": 104,
+        "fieldResolution": 64,
+        "seamCount": 9
+      },
+      "smokeSteps": 36,
+      "pointSources": 3,
+      "sparkCapacity": 196,
+      "pointShadowSizes": [
+        1024
+      ]
+    },
+    "balanced": {
+      "solids": {
+        "min": [
+          -0.512079,
+          0,
+          -0.499762
+        ],
+        "max": [
+          0.511195,
+          0.2969,
+          0.504687
+        ],
+        "size": [
+          1.023273,
+          0.2969,
+          1.004449
+        ],
+        "meshes": 13,
+        "triangles": 61410
+      },
+      "wood": {
+        "count": 6,
+        "triangles": 32618
+      },
+      "hearth": {
+        "stones": 21,
+        "fragments": 852,
+        "incandescent": 394,
+        "triangles": 28792
+      },
+      "textures": 11,
+      "flame": {
+        "steps": 60,
+        "fieldResolution": 64,
+        "seamCount": 9
+      },
+      "smokeSteps": 21,
+      "pointSources": 3,
+      "sparkCapacity": 102,
+      "pointShadowSizes": [
+        512
+      ]
+    }
+  }
+}

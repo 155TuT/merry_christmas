@@ -1,0 +1,35 @@
+{
+  "name": "lyngen-winter-night",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A snowy Norwegian fjord with live Three.js lighting and spatial audio",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/build.ts --dev",
+    "build": "npm run typecheck && node tools/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "format": "prettier --write src \"assets/**/*.ts\" tests tools",
+    "assets:models": "node assets/abies/tools/export.ts && node assets/campfire/tools/export.ts && node assets/scarf/tools/export.ts",
+    "assets:chart": "node assets/scarf/tools/chart-build.ts",
+    "assets:spec": "node assets/abies/tools/spec.ts && node assets/campfire/tools/spec.ts"
+  },
+  "dependencies": {
+    "@lucide/lab": "0.25.0",
+    "lucide": "1.95.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/pngjs": "6.0.5",
+    "@types/three": "0.188.0",
+    "esbuild": "0.27.4",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

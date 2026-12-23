@@ -1,0 +1,40 @@
+{
+  "title": "金菱与猫耳",
+  "colorway": "焦糖栗子",
+  "colorSpace": "sRGB",
+  "widthCm": 18,
+  "lengthCm": 280,
+  "fringe": {
+    "lengthCm": 7,
+    "bundlesPerEnd": 15,
+    "ends": ["head", "tail"]
+  },
+  "gauge": {
+    "sampleCm": 10,
+    "stitches": 25,
+    "rows": 32
+  },
+  "sections": [
+    { "id": "head", "title": "首端", "label": "灰发黑帽", "start": 0, "rows": 64, "count": 1 },
+    { "id": "repeat", "title": "中段", "label": "红绿金菱", "start": 64, "rows": 96, "count": 8 },
+    { "id": "tail", "title": "末端", "label": "紫发灰帽", "start": 832, "rows": 64, "count": 1 }
+  ],
+  "coordinates": {
+    "indexBase": 0,
+    "origin": "首端正面左下角，不含流苏",
+    "u": "面对首端，由左向右",
+    "v": "从首端脚底到末端脚底",
+    "cellCenter": ["(column + 0.5) / width", "(row + 0.5) / height"],
+    "rasterTop": "rows[height - 1]",
+    "tailUpright": "把从正面展开的末端旋转 180°，仅用于垂挂视图"
+  },
+  "primary": ["s", "b", "r", "g", "y"],
+  "colorNames": {
+    "s": "焦糖外缘", "b": "肉桂边花", "r": "红棕", "g": "松绿", "y": "金菱",
+    "c": "奶油镶线", "o": "深棕轮廓", "l": "琥珀边线", "i": "浅杏镶线",
+    "f": "栗色底纹", "z": "花心暗金", "R": "红棕暗部", "G": "松绿暗部",
+    "h": "炭黑兜帽", "d": "炭黑暗部", "t": "灰黑亮部", "a": "银灰", "v": "银灰暗部",
+    "m": "银灰高光", "p": "肤色", "q": "肤色暗部", "e": "黑眼睛", "w": "蝴蝶结",
+    "u": "浅紫", "j": "浅紫暗部", "k": "紫眼睛", "n": "淡紫高光", "x": "暗紫预留"
+  }
+}

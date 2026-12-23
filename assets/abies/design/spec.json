@@ -1,0 +1,314 @@
+{
+  "name": "金扇冷杉",
+  "id": "abies",
+  "revision": 2,
+  "three": "0.188.0",
+  "runtime": "runtime/abies.ts",
+  "static": "models/abies.glb",
+  "layout": "design/arrangement.json",
+  "coordinates": {
+    "unit": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "centre of rattan collar on floor"
+  },
+  "rest": {
+    "min": [
+      -0.709898,
+      0,
+      -0.74379
+    ],
+    "max": [
+      0.764823,
+      2.5437,
+      0.723998
+    ],
+    "size": [
+      1.474721,
+      2.5437,
+      1.467788
+    ]
+  },
+  "parts": {
+    "fir": {
+      "name": "Abies · Nordmann fir",
+      "min": [
+        -0.708601,
+        0.219525,
+        -0.74379
+      ],
+      "max": [
+        0.764823,
+        2.30003,
+        0.702644
+      ],
+      "size": [
+        1.473424,
+        2.080505,
+        1.446434
+      ]
+    },
+    "ginkgo": {
+      "name": "abies-ginkgo-clusters",
+      "min": [
+        -0.661434,
+        0.486519,
+        -0.69874
+      ],
+      "max": [
+        0.705994,
+        2.142359,
+        0.701805
+      ],
+      "size": [
+        1.367429,
+        1.65584,
+        1.400545
+      ]
+    },
+    "ornaments": {
+      "name": "abies-ornaments",
+      "min": [
+        -0.709898,
+        0.476656,
+        -0.675065
+      ],
+      "max": [
+        0.698031,
+        2.05726,
+        0.723998
+      ],
+      "size": [
+        1.407929,
+        1.580604,
+        1.399063
+      ]
+    },
+    "crate": {
+      "name": "Abies · Woven rattan collar",
+      "min": [
+        -0.387575,
+        0,
+        -0.385144
+      ],
+      "max": [
+        0.378641,
+        0.30491,
+        0.385707
+      ],
+      "size": [
+        0.766216,
+        0.30491,
+        0.770852
+      ]
+    },
+    "star": {
+      "name": "Abies · Folded star",
+      "min": [
+        -0.162929,
+        2.16,
+        -0.155634
+      ],
+      "max": [
+        0.165888,
+        2.5437,
+        0.157629
+      ],
+      "size": [
+        0.328817,
+        0.3837,
+        0.313263
+      ]
+    }
+  },
+  "motion": {
+    "wind": "local XZ in m/s",
+    "speedLimit": 2.8,
+    "deltaLimitSeconds": 0.1,
+    "recommendedClearance": 0.15
+  },
+  "ginkgo": {
+    "layerSplitY": [
+      0.98,
+      1.77
+    ],
+    "layers": {
+      "upper": {
+        "clusters": 19,
+        "leaves": 70,
+        "sizes": {
+          "3": 6,
+          "4": 13
+        },
+        "scale": [
+          0.720583,
+          0.882732
+        ]
+      },
+      "middle": {
+        "clusters": 73,
+        "leaves": 357,
+        "sizes": {
+          "4": 32,
+          "5": 17,
+          "6": 24
+        },
+        "scale": [
+          0.7784,
+          1.199139
+        ]
+      },
+      "lower": {
+        "clusters": 35,
+        "leaves": 199,
+        "sizes": {
+          "5": 18,
+          "6": 10,
+          "7": 7
+        },
+        "scale": [
+          1.05888,
+          1.311173
+        ]
+      }
+    },
+    "secondOrderBundles": 97,
+    "garland": {
+      "bands": {
+        "0": 46,
+        "1": 36,
+        "2": 28,
+        "3": 17
+      },
+      "bottomBand": 0,
+      "topBand": 3,
+      "plumes": {
+        "0": 2,
+        "1": 3,
+        "2": 3,
+        "3": 1
+      }
+    },
+    "darkCotton": true,
+    "siteIdsUnique": true
+  },
+  "decoration": {
+    "bow": 9,
+    "straw": 8,
+    "cone": 14,
+    "bell": 9,
+    "berry": 16,
+    "grass": 9
+  },
+  "crate": {
+    "type": "woven rattan collar",
+    "pairedStakes": 32,
+    "pairedRows": 16,
+    "braidedRims": 2
+  },
+  "star": {
+    "position": [
+      0,
+      2.357,
+      0
+    ],
+    "points": 12,
+    "facets": 60,
+    "strawEdges": 90,
+    "lightColor": "#ffbb61",
+    "pointIntensity": 0.135,
+    "defaultPower": 1,
+    "range": [
+      0,
+      2
+    ]
+  },
+  "profiles": {
+    "high": {
+      "seed": 20261225,
+      "quality": "high",
+      "triangles": 2527481,
+      "meshes": 51,
+      "needles": 359908,
+      "forks": 699,
+      "secondaryForks": 1266,
+      "clusters": 127,
+      "fans": 626,
+      "ornaments": 65,
+      "studs": 0,
+      "weaveRows": 16,
+      "weaveStakes": 32,
+      "braids": 2,
+      "facets": 60,
+      "instances": 11850,
+      "materials": 22,
+      "textures": 27,
+      "textureBytesWithoutMipmaps": 12066816,
+      "parts": {
+        "fir": {
+          "triangles": 1848021,
+          "meshes": 25
+        },
+        "ginkgo": {
+          "triangles": 198412,
+          "meshes": 3
+        },
+        "ornaments": {
+          "triangles": 335732,
+          "meshes": 15
+        },
+        "crate": {
+          "triangles": 134656,
+          "meshes": 5
+        },
+        "star": {
+          "triangles": 10660,
+          "meshes": 3
+        }
+      }
+    },
+    "balanced": {
+      "seed": 20261225,
+      "quality": "balanced",
+      "triangles": 945190,
+      "meshes": 39,
+      "needles": 262506,
+      "forks": 699,
+      "secondaryForks": 1266,
+      "clusters": 127,
+      "fans": 626,
+      "ornaments": 65,
+      "studs": 0,
+      "weaveRows": 16,
+      "weaveStakes": 32,
+      "braids": 2,
+      "facets": 60,
+      "instances": 11850,
+      "materials": 22,
+      "textures": 27,
+      "textureBytesWithoutMipmaps": 3809280,
+      "parts": {
+        "fir": {
+          "triangles": 642574,
+          "meshes": 13
+        },
+        "ginkgo": {
+          "triangles": 82032,
+          "meshes": 3
+        },
+        "ornaments": {
+          "triangles": 159428,
+          "meshes": 15
+        },
+        "crate": {
+          "triangles": 53856,
+          "meshes": 5
+        },
+        "star": {
+          "triangles": 7300,
+          "meshes": 3
+        }
+      }
+    }
+  }
+}

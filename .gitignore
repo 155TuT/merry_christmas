@@ -1,0 +1,10 @@
+node_modules/
+/dist/
+/output/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*.glb.*.tmp
+/assets/abies/models/abies-*.glb
+/assets/scarf/models/caramel-flat.glb
