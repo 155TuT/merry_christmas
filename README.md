@@ -1,4 +1,4 @@
-# 圣诞夜的海湾
+# 北欧 极光 圣诞夜的海湾
 
 一个用 TypeScript 和 Three.js 构建的极光海湾。场景、天气与环境声实时生成，背景音乐使用麗美的《SMALL HAPPINESS》。浏览器需支持 WebGL 2。
 
@@ -40,3 +40,10 @@ npm run build
 - [天空](src/sky/index.ts)分层绘制星空与极光。[海面](src/sea/index.ts)混合波谱、反射和折射，[雪岸](src/coast/index.ts)利用天空辐照、窗光遮挡和冰晶高光回应光照。飘雪、水面、火焰和织物共享[风场](src/weather/wind.ts)。
 - [山体](src/mountains/terrain.ts)先计算完整地形，按[帧预算](src/load.ts)切换网格索引、像素预算和镜像更新频率。冷杉、篝火和围巾的制作思路见[素材说明](assets/README.md)。
 - [菜单](src/ui/menu.ts)采用原生对话框和 [Lucide](https://lucide.dev/guide/lucide) 图标，按需打包。Three.js、Lucide 和 Lucide Lab 的许可文本随脚本分发。
+
+## 致谢
+
+本项目由 `gpt6.3 astra` 完成，本人只提供了素材美术建议
+
+> [IMPORTANT]
+> 本项目是 2026 年圣诞节送给 @Ginkgo77777 的礼物，祝愿大家圣诞快乐
